@@ -1,0 +1,2 @@
+# quick2cart_joomla6_instalable
+quick2cart_joomla6_instalable
